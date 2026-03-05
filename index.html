@@ -8,6 +8,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
+<!-- Vercel Analytics -->
+<script defer src="/_vercel/insights/script.js"></script>
+
 <style>
 :root {
   --navy-900: #0b1228;
@@ -501,12 +504,11 @@ nav {
 #program {
   background: #dce8f8;
   min-height:100vh;
-  padding-top:66px;
 }
 
 .program-hero {
   background:linear-gradient(140deg, var(--navy-900) 0%, var(--navy-700) 55%, var(--blue-mid) 100%);
-  padding:5rem 5% 4rem;
+  padding:calc(5rem + 66px) 5% 4rem;
   position:relative;
   overflow:hidden;
   text-align:center;
@@ -782,7 +784,7 @@ footer strong { color: var(--navy-200); letter-spacing:0.22em; }
   .features-bar { flex-wrap: wrap; justify-content: center; }
   .feat-item + .feat-item::before { display: none; }
   .schedule-container { padding: 2rem 4% 4rem; }
-  .program-hero { padding: 4rem 5% 3rem; }
+  .program-hero { padding: calc(4rem + 66px) 5% 3rem; }
 }
 
 /* Mobile */
@@ -826,7 +828,7 @@ footer strong { color: var(--navy-200); letter-spacing:0.22em; }
   .features-bar { padding: 2rem 5%; flex-direction: column; align-items: center; }
   .feat-num { font-size: 2.8rem; }
 
-  .program-hero { padding: 3rem 5% 2.5rem; }
+  .program-hero { padding: calc(3rem + 58px) 5% 2.5rem; }
   .prog-logo { height: 60px; }
   .ph-sub { font-size: 0.95rem; }
   .ph-dates { font-size: 0.62rem; letter-spacing: 0.14em; }
